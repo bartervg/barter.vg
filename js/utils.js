@@ -57,12 +57,12 @@ function init() {
         elem.addEventListener("change", event => event.target.form.submit());
     }
 
-    let checkBoxes = document.querySelectorAll("[type=checkbox][name='add[]'], [type=checkbox][name='edit[]']");
+    let checkBoxes = document.querySelectorAll("[type=checkbox][name='add[]'], [type=checkbox][name='edit[]'], [type=checkbox][name='move[]']");
     for (let checkbox of checkBoxes) {
         checkbox.addEventListener("click", updateCheckedCount);
     }
 
-    ["edit[]", "add[]", "add_to_offer_1[]", "add_to_offer_2[]"].forEach((name) => {
+    ["edit[]", "add[]", "move[]", "add_to_offer_1[]", "add_to_offer_2[]"].forEach((name) => {
         let key = `${name}lastChecked`;
         window[key] = null;
         document.querySelectorAll(`input[name="${name}"]`).forEach((a, f, e) => {
