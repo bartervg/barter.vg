@@ -12,3 +12,7 @@ Thank you for helping to make the site better! Please keep the following in mind
 
 ## License
 This project is licensed under the terms of the MIT license. Data and files not included in this repo may have different licenses.
+
+### 修复了 counter offer 隐藏已完成或失败 offer 的问题
+
+在 `js/utils.js` 中添加了 `validateCounterOffer` 函数，确保只有 proposed 或 pending 状态的 offer 可以被 counter。
